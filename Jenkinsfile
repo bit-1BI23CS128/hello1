@@ -9,7 +9,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/bit-1BI23CS128/hello1'
+                git branch: 'master', url: 'https://github.com/bit-1BI23CS128/hello1.git'
             }
         }
 
